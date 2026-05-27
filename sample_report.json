@@ -1,0 +1,33 @@
+{
+  "scanned_at": "2026-05-27T14:30:00+00:00",
+  "users": [
+    {
+      "username": "deploy-bot",
+      "findings": [
+        "No MFA device enabled.",
+        "Access key AKIAEXAMPLE1234567890 is 214 days old (threshold: 90) — rotate it."
+      ]
+    },
+    {
+      "username": "admin-jane",
+      "findings": [
+        "Has AdministratorAccess attached directly (violates least privilege)."
+      ]
+    },
+    {
+      "username": "legacy-service",
+      "findings": [
+        "Access key AKIAEXAMPLE0987654321 has NEVER been used — consider deleting it."
+      ]
+    },
+    {
+      "username": "ci-runner",
+      "findings": []
+    }
+  ],
+  "summary": {
+    "total_users": 4,
+    "users_with_findings": 3,
+    "total_findings": 4
+  }
+}

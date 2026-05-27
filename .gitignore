@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# AWS credentials — NEVER commit these
+.aws/
+*.pem
+credentials
+
+# Reports (may contain account details)
+*.json
+!sample_report.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
